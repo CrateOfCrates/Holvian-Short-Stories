@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MoveObject
   moveName: Blind Fire
   baseTokens:
-  - display: {fileID: 658460085, guid: 438e48f8e4c7ece40bbe7b8bdff291e5, type: 3}
+  - display: {fileID: -537147650, guid: 438e48f8e4c7ece40bbe7b8bdff291e5, type: 3}
     tokenTarget: 1
     animationPlayedTarget: {fileID: 11400000, guid: 1715896a9a2033d4799ec3185230f3c9, type: 2}
     onUseText: Fires away!

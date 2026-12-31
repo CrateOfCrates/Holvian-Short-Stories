@@ -146,6 +146,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: status_effects_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda0b56659251854db121a2727f0af3f
+      internalID: 607698881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -164,6 +186,7 @@ TextureImporter:
     nameFileIdTable:
       status_effects_0: 4770986977414676471
       status_effects_1: 309414466850391618
+      status_effects_2: 607698881
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

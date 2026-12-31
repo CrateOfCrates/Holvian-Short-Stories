@@ -29,8 +29,7 @@ MonoBehaviour:
     - rid: 5079230807514808643
   mpCost: 5
   moveTarget: 1
-  moveDescription: 'A common tactic taken by soldiers in desperation. Slow to act,
-    but hits hard.  '
+  moveDescription: Close Range Melee Attack
   references:
     version: 2
     RefIds:

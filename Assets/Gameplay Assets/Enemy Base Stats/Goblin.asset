@@ -31,7 +31,7 @@ MonoBehaviour:
   aiChoices:
   - rid: 5079230807514808918
   - rid: 5079230807514808919
-  - rid: 5079230807514808920
+  - rid: 7297240487338705067
   references:
     version: 2
     RefIds:
@@ -47,7 +47,7 @@ MonoBehaviour:
         bonusScore: 30
         moveIndex: 1
         turnInterval: 3
-    - rid: 5079230807514808920
+    - rid: 7297240487338705067
       type: {class: aiChoice, ns: , asm: Assembly-CSharp}
       data:
         bonusScore: 0
